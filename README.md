@@ -9,7 +9,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=BA9DFF&center=true&vCenter=true&width=700&lines=Data+Analyst+%F0%9F%93%8A;Data+Visualization+Enthusiast+%F0%9F%93%88;Business+Intelligence+%F0%9F%92%9C;Turning+Data+Into+Insights+%E2%9C%A8" alt="Typing SVG"/>
 </p>
 
-<h1 align="center">💜 Hi, I'm Tamanna Samantaray!</h1>
+<h1 align="center"> 💜 Hi,
+  I'm Tamanna Samantaray! 👋🏻</h1>
 
 <h3 align="center">Data Analyst | Data Visualization | Business Intelligence</h3>
 
