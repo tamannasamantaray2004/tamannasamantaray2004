@@ -1,37 +1,33 @@
 
-<!-- 💜 Animated Header -->
+<!-- Animated Purple Welcome Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:9370DB,100:E6A8D7&height=180&section=header&text=Welcome%20to%20My%20Data%20World!&fontSize=28&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
+</p>
 
-<h1 align="center">💜 Hi, I'm Tamanna Samantaray!</h1>
-
+<!-- Typing Animation -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=BA9DFF&center=true&vCenter=true&width=700&lines=Data+Analyst+%F0%9F%93%8A;Data+Visualization+Enthusiast+%F0%9F%93%88;Business+Intelligence+%F0%9F%92%9C;Turning+Data+Into+Insights+%E2%9C%A8" alt="Typing SVG"/>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=8&section=header" width="100%"/>
-</p>
+<h1 align="center">💜 Hi, I'm Tamanna Samantaray!</h1>
 
-<h3 align="center">👩‍💻 Data Analyst | Data Visualization | Business Intelligence</h3>
+<h3 align="center">Data Analyst | Data Visualization | Business Intelligence</h3>
 
 <p align="center">
-  Welcome to my GitHub profile! ✨
+  Turning raw data into meaningful insights and smarter decisions.
 </p>
-
-I'm passionate about **Data Analytics, Business Intelligence, Data Visualization and Generative AI**. I enjoy exploring datasets, identifying patterns, uncovering insights and transforming raw data into meaningful information that supports better decision-making.
-
-I love working with data, creating interactive dashboards, performing exploratory data analysis and solving real-world problems through data-driven approaches.
 
 ---
 
 ## 🌷 About Me
 
-- 📊 Passionate about Data Analytics and Business Intelligence
-- 📈 Experienced in building interactive dashboards and data visualizations
-- 🐍 Skilled in Python for data analysis and exploratory data analysis
-- 🗄️ Proficient in SQL and relational database management
-- 📉 Interested in statistical analysis, data exploration and business insights
-- 🤖 Exploring the potential of Generative AI and AI-powered applications
-- 💡 Always interested in learning, experimenting and solving analytical problems
+- 💜 Passionate about Data Analytics, Business Intelligence, and Data Visualization.
+- 📊 Interested in building interactive dashboards and uncovering meaningful insights.
+- 🐍 Skilled in Python for data analysis, manipulation, and visualization.
+- 💻 Proficient in SQL for querying, analyzing, and managing data.
+- 📈 Interested in Statistics, Business Insights, and Data-Driven Decision Making.
+- 🤖 Exploring Generative AI and its applications in analytics.
+- ✨ Always learning, experimenting, and growing as a Data Analyst.
 
 ---
 
@@ -40,10 +36,10 @@ I love working with data, creating interactive dashboards, performing explorator
 ### 📊 Data Analytics & Visualization
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
 </p>
 
@@ -58,20 +54,20 @@ I love working with data, creating interactive dashboards, performing explorator
 ### 🗄️ Databases & Query Languages
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB_Basics-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 </p>
 
-### 📚 Analytics & Statistical Concepts
+### 📈 Analytics & Statistical Concepts
 
 - Exploratory Data Analysis (EDA)
 - Data Cleaning & Data Wrangling
 - Statistics & Probability
 - Hypothesis Testing
 - A/B Testing
-- Regression Analysis
+- Regression Analysis (Fundamentals)
 - KPI Reporting & Dashboarding
 - Data Modeling
 - DAX & Power Query
@@ -86,46 +82,50 @@ I love working with data, creating interactive dashboards, performing explorator
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
 ### 🤖 Generative AI
 
 <p>
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Generative_AI-9370DB?style=for-the-badge&logo=openai&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 What I Work On
+## 🔍 What I Work On
 
-- 📊 Building interactive dashboards and business intelligence reports
-- 📈 Analyzing datasets to identify trends, patterns and insights
-- 🐍 Performing data analysis and visualization using Python
-- 🗄️ Writing SQL queries for data extraction and reporting
-- 📉 Exploring statistical techniques and analytical methods
-- 🤖 Exploring Generative AI and data-driven applications
+- 📊 Creating interactive dashboards and visual reports.
+- 📈 Analyzing data to identify trends, patterns, and business insights.
+- 🐍 Performing data analysis and visualization using Python.
+- 💻 Writing SQL queries to extract and analyze data.
+- 📉 Applying statistical techniques to support data-driven decisions.
+- 🤖 Exploring Generative AI and data-driven applications.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tamannasamantaray2004&show_icons=true&theme=tokyonight&title_color=BA9DFF&icon_color=FF79C6&border_color=9B7EBD" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tamannasamantaray2004&theme=tokyonight&ring=BA9DFF&fire=FF79C6&currStreakLabel=BA9DFF&sideLabels=BA9DFF&border=9B7EBD" height="165"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tamannasamantaray2004&show_icons=true&theme=tokyonight&title_color=BA9DFF&icon_color=BA9DFF&text_color=FFFFFF&bg_color=0D1117&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamannasamantaray2004&layout=compact&theme=tokyonight&title_color=BA9DFF&text_color=FFFFFF&bg_color=0D1117&hide_border=true" alt="Top Languages"/>
 </p>
-
----
-
-## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamannasamantaray2004&layout=compact&theme=tokyonight&title_color=BA9DFF&border_color=9B7EBD"/>
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=tamannasamantaray2004&theme=tokyonight&hide_border=true&ring=BA9DFF&fire=BA9DFF&currStreakLabel=BA9DFF" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 🤝 Let's Connect!
+## 🐍 My Contribution Activity
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tamannasamantaray2004&label=PROFILE+VIEWS&color=BA9DFF&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+---
+
+## 🌐 Let's Connect!
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tamanna-samantaray/">
@@ -141,8 +141,14 @@ I love working with data, creating interactive dashboards, performing explorator
 
 ---
 
+<h3 align="center">💜 Dream • Learn • Analyze • Build • Grow ♡</h3>
+
 <p align="center">
-  <i>Dream • Learn • Analyze • Build • Grow ♡</i>
-  <br/><br/>
-  <b>Thanks for visiting my profile!</b> 💜
+  Thanks for visiting my profile! ✨
+  <br/>
+  Let's connect and turn data into something meaningful. 💜
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:9370DB,100:E6A8D7&height=100&section=footer" width="100%"/>
 </p>
